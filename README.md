@@ -1,52 +1,20 @@
 # Nexalume Solutions
 
-Premium AI-first technology company website built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and GSAP.
+Marketing site for Nexalume Solutions, an AI and software engineering company in Jaipur, India. The site presents service offerings, illustrative use cases, the delivery process, and ways to start a project.
 
-**Live domain:** [nexalume.in](https://nexalume.in)
+## Local development
 
-## Tech Stack
+Requires Node.js 20.9 or later.
 
-- **Framework:** Next.js 16 (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS v4
-- **Animations:** Framer Motion, GSAP
-- **UI:** Shadcn-style components (Radix UI)
-- **Icons:** Lucide React
-
-## Getting Started
-
-```bash
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [localhost:3000](http://localhost:3000). Use `npm run build` to validate the production build and `npm start` to serve it.
 
-## Build for Production
+## Project inquiries
 
-```bash
-npm run build
-npm start
-```
+The inquiry form opens a prefilled email or WhatsApp draft. Visitors review and send their own message. Direct email, telephone, and WhatsApp links are also available. The form does not store submissions or require a mail service. Update the destination details in `src/lib/data.ts`.
 
-## Project Structure
-
-```
-src/
-├── app/              # Next.js App Router pages & layout
-├── components/
-│   ├── animations/   # AI background, scroll reveal, parallax
-│   ├── effects/        # Mouse glow, scroll progress
-│   ├── layout/         # Navbar, Footer, floating buttons
-│   ├── sections/       # All page sections
-│   └── ui/             # Reusable UI components
-└── lib/                # Data & utilities
-```
-
-## Sections
-
-Hero · Trusted By · About · Services · Why Choose Us · Tech Stack · Success Process · Industries · Case Studies · Portfolio · Products · Testimonials · Blog · Careers · FAQ · Contact
-
-## Deployment
-
-Deploy to Vercel, Netlify, or any Node.js hosting platform. Set the domain to `nexalume.in`.
+The public domain, canonical URL, and sitemap are configured for [nexalume.in](https://nexalume.in).

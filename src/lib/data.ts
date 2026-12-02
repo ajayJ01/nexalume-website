@@ -6,6 +6,15 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
+const officeStreet = "9/132, Vaishali Nagar";
+const officeCity = "Jaipur, Rajasthan 302021, India";
+
+export const officeAddressLines = [
+  `Basement, ${officeStreet}`,
+  "Near Rajawat Manor, Chitrakoot",
+  officeCity,
+];
+
 export const siteConfig = {
   name: "Nexalume Solutions",
   domain: "https://nexalume.in",
@@ -13,8 +22,15 @@ export const siteConfig = {
   email: "hello@nexalume.in",
   phone: "+91 86195 06356",
   whatsapp: "918619506356",
-  address: "Jaipur, Rajasthan, India",
+  address: officeAddressLines.join(", "),
 };
+
+export const officeMapUrl = `https://maps.apple.com/search?query=${encodeURIComponent(`${officeStreet}, Chitrakoot, ${officeCity}`)}`;
+
+export const leadership = [
+  { name: "Ajay Jakhar", role: "Director & CEO", initials: "AJ" },
+  { name: "Harish Saini", role: "Director", initials: "HS" },
+];
 
 export const navLinks = [
   { label: "About", href: "#about" },

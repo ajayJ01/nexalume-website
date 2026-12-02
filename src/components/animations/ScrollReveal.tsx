@@ -56,7 +56,6 @@ export function AnimatedCounter({
   useEffect(() => {
     if (!isInView || !ref.current) return;
 
-    let start = 0;
     const end = value;
     const startTime = performance.now();
 
