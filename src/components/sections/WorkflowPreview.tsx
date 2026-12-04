@@ -51,7 +51,7 @@ export function WorkflowPreview() {
           </button>
         ))}
       </div>
-      <div className="preview-result" aria-live="polite">
+      <div className="preview-result" aria-live="polite" key={selected}>
         <div className="preview-result-title"><Icon size={20} aria-hidden="true" /><h3>{title}</h3></div>
         <p className="preview-input">{input}</p>
         <p>{output}</p>

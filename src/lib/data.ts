@@ -25,7 +25,7 @@ export const siteConfig = {
   address: officeAddressLines.join(", "),
 };
 
-export const officeMapUrl = `https://maps.apple.com/search?query=${encodeURIComponent(`${officeStreet}, Chitrakoot, ${officeCity}`)}`;
+export const officeMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${officeStreet}, Chitrakoot, ${officeCity}`)}`;
 
 export const leadership = [
   { name: "Ajay Jakhar", role: "Director & CEO", initials: "AJ" },

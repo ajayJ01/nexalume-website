@@ -44,7 +44,7 @@ export function SiteFooter() {
             <address>
               {officeAddressLines.map((line) => <span key={line}>{line}</span>)}
             </address>
-            <a href={officeMapUrl} target="_blank" rel="noopener noreferrer">Search address in Apple Maps</a>
+            <a href={officeMapUrl} target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
           </div>
         </div>
         <div className="footer-bottom">

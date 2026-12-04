@@ -14,12 +14,21 @@ export function SiteHeader() {
   const mobileToggle = useRef<HTMLButtonElement>(null);
   const triggers = useRef<Record<string, HTMLButtonElement | null>>({});
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [menu, setMenu] = useState<{ href: string; pinned: boolean } | null>(null);
 
   function closeNavigation() {
     setMenu(null);
     setMobileOpen(false);
   }
+
+  useEffect(() => {
+    const updateScrolled = () => setScrolled(window.scrollY > 6);
+
+    updateScrolled();
+    window.addEventListener("scroll", updateScrolled, { passive: true });
+    return () => window.removeEventListener("scroll", updateScrolled);
+  }, []);
 
   useEffect(() => {
     function handleOutside(event: PointerEvent) {
@@ -42,7 +51,7 @@ export function SiteHeader() {
   }, [menu, mobileOpen]);
 
   return (
-    <header className="site-header" ref={header} onBlur={(event) => {
+    <header className="site-header" data-scrolled={scrolled} ref={header} onBlur={(event) => {
       if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) closeNavigation();
     }}>
       <div className="header-utility">

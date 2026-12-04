@@ -24,7 +24,7 @@ export function Leadership() {
             {officeAddressLines.map((line) => <span key={line}>{line}</span>)}
           </address>
           <a className="button button-outline" href={officeMapUrl} target="_blank" rel="noopener noreferrer">
-            <MapPin size={17} aria-hidden="true" /> Search address in Apple Maps
+            <MapPin size={17} aria-hidden="true" /> Open in Google Maps
           </a>
         </section>
       </div>
